@@ -1,0 +1,67 @@
+This repo is an experiment probing correlation between:
+    - IMF solar wind data
+    - Flight delays (by cause)
+    - Delta Airlines stock price
+
+Notable features include:
+
+Impact scoring:
+
+    Uses IMF data at minutely timeframes to derive different supporting variables as well as
+    physics based equations and z-score normalization to output a consistent impact score
+
+Delta Airlines stock decomposition & correlation with delays by reason
+
+    Uses downlaode delta airlines stock, as well as SPY, USO, and XLE (high impact stocks)
+    in order to decompose DAL stock as a combination of returns from the three stocks with
+    a unique individual excess. 
+
+    We measure the stock itself as well as the excess computed, and we combine multiple statistical 
+    evaluatory techniques as well as nonlinear regression models to find how much information
+    flight delays for the month contains abbout the final return or value of Delta Airlines
+    stock at the end of the month.
+
+    We observe that the delays do carry meaningful information, but anaysis on what relationship 
+    exists exactly requires further testing and scrutiny.
+
+Additionally, learned concepts include:
+
+    Structure projects better:
+
+        Rather than randomly probing and testing differnet ideas, we should write out a plan.
+
+        The structure should look like:
+        
+        Hypothesis --> needs (data, equations, etc) --> code/pipeline --> tests --> results/conclusion
+
+        This added structure and routine will help save time and complication.
+        As well we should start being more independent in our analysis and rely less on tools when possible
+        It will also assist on avoiding the "burnout" or meaningless feeling when turnng over vague, non-ending 
+        tests such as this one.
+
+
+    Derivation of equations:
+
+        You dont make up equations by feeling, you either derive them with real concepts that are 
+        already tested and based in real mathematics or physics; or take an already made equaiton and
+        use regression or ML to fit parameters (weights) to reflect real world effects.
+
+        This is why in-sample and out-of-sample data is important, not just for raw stock relationship
+        observation, but also for exploring relationships and finding equations to mdoel other sets of data;
+        like in our impact score search.
+
+            One of the techniques involved using physics based equations as well as regressed weights
+            for each section of variables so that we could model as close to real measuremts, in our case 
+            dst data, better.
+
+
+    Access to data and feasibility
+
+        This project made it extra clear how annoying accessing data can be.
+
+        It's scruitnous and tedious but I'm unsure of other ways to work around this problem.
+
+        Additionally it's expensive, so hopefully we can explore techniques for obtaining data 
+        more quickly and with more ease.
+
+

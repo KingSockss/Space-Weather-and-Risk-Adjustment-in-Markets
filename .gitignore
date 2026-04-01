@@ -1,0 +1,18 @@
+# Python
+Venv/
+__pycache__/
+*.pyc
+
+# Data / outputs (VERY IMPORTANT)
+delay_data/
+#*_output/
+dscovr_1m_build/
+dst_output/
+
+# Large files
+*.parquet
+*.csv
+*.json
+
+# OS
+.DS_Store

@@ -1,0 +1,21 @@
+Monthly Impact vs Airline Delays Summary
+=============================================
+
+Impact input:  /Users/socks/Repositories/Space-Weather-and-Risk-Adjustment-in-Markets/impact_output/combined_impact_dataset.csv
+Airline input: /Users/socks/Repositories/Space-Weather-and-Risk-Adjustment-in-Markets/delay_data/Airline_Delay_Cause.csv
+Output dir:    /Users/socks/Repositories/Space-Weather-and-Risk-Adjustment-in-Markets/impact_delay_output
+
+Months included: 8
+Start month: 2025-01-01 00:00:00
+End month:   2025-08-01 00:00:00
+
+Correlation (Impact Score vs NAS Delays):   0.03430411733051597
+Correlation (Impact Score vs Total Delays): -0.2391249087998653
+
+Columns in merged CSV:
+ - month_start
+ - monthly_total_impact_score
+ - impact_minutes_used
+ - monthly_total_delays
+ - monthly_nas_delays
+ - monthly_nas_pct_of_total_delays

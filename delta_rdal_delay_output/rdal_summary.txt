@@ -1,0 +1,33 @@
+Delta RDAL Residual vs Monthly Delays Analysis
+================================================
+
+Carrier: DL
+Ticker: DAL
+Factor model: DAL ~ SPY + USO + XLE
+Months used: 59
+Date range: 2021-02-01 to 2025-12-01
+
+Definitions
+- dal_ret = monthly DAL log return
+- rdal = dal_ret residual after removing SPY, USO, and XLE explained components
+- total_delays = monthly sum of arr_del15
+- nas_ct_delays = monthly sum of nas_ct
+
+Regression summary
+   Observations: 60
+   R-squared:    0.35246067521152724
+   Const:        -0.009192571327220182
+   Beta SPY:     1.0623349262606627
+   Beta USO:     -0.2573913621945768
+   Beta XLE:     0.6361845307431669
+
+Nonlinear correlation results
+1) RDAL vs Total Delays
+   Distance correlation: 0.15530244215750197
+   Mutual information:   0.0
+   Observations:         59
+
+2) RDAL vs NAS_ct Delays
+   Distance correlation: 0.13954716272899398
+   Mutual information:   0.0
+   Observations:         59

@@ -1,0 +1,23 @@
+Delta Stock (T+1) vs Monthly Delays Analysis
+============================================
+
+Carrier: DL
+Ticker: DAL
+Months used: 60
+Date range: 2021-01-01 to 2025-12-01
+
+Definitions
+- stock_close_t_plus_1 = Month-end adjusted DAL close from Yahoo Finance for the following month t+1, aligned to delay month t
+- total_delays = monthly sum of arr_del15
+- nas_ct_delays = monthly sum of nas_ct
+
+Nonlinear correlation results
+1) stock_close_t_plus_1 vs Total Delays
+   Distance correlation: 0.2979268096134113
+   Mutual information:   0.19564274829040018
+   Observations:         60
+
+2) stock_close_t_plus_1 vs NAS_ct Delays
+   Distance correlation: 0.3893750767872984
+   Mutual information:   0.16482695028037053
+   Observations:         60
